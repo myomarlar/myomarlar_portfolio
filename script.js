@@ -12,7 +12,7 @@ const defaultProjects = [
     tech: ["Next.js", "React.js", "TypeScript"],
     category: "react",
     linkType: "Live Demo",
-    url: "https://github.com/myomarlar",
+    url: "https://next-js-project-setup-files.vercel.app/",
     gradient: "from-rose-500 via-pink-600 to-indigo-600",
   },
   {
@@ -25,7 +25,7 @@ const defaultProjects = [
     tech: ["Next.js", "React.js"],
     category: "react",
     linkType: "Live Demo",
-    url: "https://github.com/myomarlar",
+    url: "https://wedding-website.vercel.app/",
     gradient: "from-fuchsia-500 via-purple-600 to-indigo-600",
   },
   {
@@ -38,7 +38,7 @@ const defaultProjects = [
     tech: ["HTML", "CSS", "JavaScript", "Collaborative"],
     category: "web",
     linkType: "GitHub Repository",
-    url: "https://github.com/myomarlar",
+    url: "https://github.com/myomarlar/Coffee_Shop",
     gradient: "from-amber-600 via-orange-700 to-stone-800",
   },
   {
@@ -50,7 +50,7 @@ const defaultProjects = [
     tech: ["React.js", "UI/UX", "Responsive"],
     category: "react",
     linkType: "Live Demo",
-    url: "https://github.com/myomarlar",
+    url: "https://dashboard-theme-lemon.vercel.app/",
     gradient: "from-indigo-500 via-blue-600 to-cyan-600",
   },
   {
@@ -62,7 +62,7 @@ const defaultProjects = [
     tech: ["Frontend", "Search & Filter UI"],
     category: "web",
     linkType: "Live Demo",
-    url: "https://github.com/myomarlar",
+    url: "https://directoryproject-ttm.netlify.app/",
     gradient: "from-emerald-500 via-teal-600 to-cyan-700",
   },
   {
@@ -74,32 +74,8 @@ const defaultProjects = [
     tech: ["HTML", "CSS", "JavaScript"],
     category: "web",
     linkType: "Live Demo",
-    url: "https://github.com/myomarlar",
+    url: "https://mmlk-geeks.netlify.app/",
     gradient: "from-violet-600 via-indigo-600 to-slate-800",
-  },
-  {
-    id: 7,
-    num: "07",
-    emoji: "☕",
-    title: "CoffeeStyle",
-    description: "A coffee-themed website project.",
-    tech: ["Modern CSS", "Responsive Layout"],
-    category: "web",
-    linkType: "Live Demo",
-    url: "https://github.com/myomarlar",
-    gradient: "from-yellow-600 via-amber-700 to-neutral-800",
-  },
-  {
-    id: 8,
-    num: "08",
-    emoji: "🌐",
-    title: "Grandium",
-    description: "A website design and development project.",
-    tech: ["UI Design", "Frontend Development"],
-    category: "web",
-    linkType: "Live Demo",
-    url: "https://github.com/myomarlar",
-    gradient: "from-sky-500 via-indigo-600 to-purple-700",
   },
 ];
 
