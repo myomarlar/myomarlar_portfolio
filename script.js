@@ -25,7 +25,7 @@ const defaultProjects = [
     tech: ["Next.js", "React.js"],
     category: "react",
     linkType: "Live Demo",
-    url: "https://wedding-website.vercel.app/",
+    url: "https://wedding-invitation-website-eight-omega.vercel.app//",
     gradient: "from-fuchsia-500 via-purple-600 to-indigo-600",
   },
   {
